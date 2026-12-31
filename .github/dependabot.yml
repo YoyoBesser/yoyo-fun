@@ -1,0 +1,11 @@
+# Weekly, one grouped PR per ecosystem: yoyo-repo-conventions skills/repo-tooling/SKILL.md
+# Add an npm entry per project when it gets a package.json.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      all:
+        patterns: ["*"]

@@ -1,0 +1,2 @@
+[modules.conventions]
+source = "github.com/YoyoBesser/yoyo-repo-conventions/dagger@v0.2.0"
